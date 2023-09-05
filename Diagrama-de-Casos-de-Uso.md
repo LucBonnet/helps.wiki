@@ -1,6 +1,6 @@
 # Diagrama
 
-![image](https://github.com/LucBonnet/helps/assets/36719698/14063fbe-3a50-4d35-a106-44ad4afe3844)
+![image](https://github.com/LucBonnet/helps/assets/36719698/11a96df3-ddb4-4b38-a0b9-618766de383f)
 
 # Especificação dos casos de uso:
 
