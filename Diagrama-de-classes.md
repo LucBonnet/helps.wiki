@@ -251,8 +251,8 @@ Associação binária entre as classes Proposta e Prestador; isto significa que 
       Associações
     </th>
     <td>
-      Associação binária de composição entre as classes Serviço (todo) e Agendamento (parte); isto significa que um serviço deve marcar somente um agendamento, e um agendamento deve ser marcado por somente um serviço.<br/><br/>
-Associação binária de composição entre as classes Serviço (todo) e Avaliação (parte); isto significa que um serviço possui somente uma avaliação, e uma avaliação deve ser somente de um serviço.
+      Associação binária de composição entre as classes Servico (todo) e Agendamento (parte); isto significa que um serviço deve marcar somente um agendamento, e um agendamento deve ser marcado por somente um serviço.<br/><br/>
+Associação binária de composição entre as classes Servico (todo) e Avaliacao (parte); isto significa que um serviço possui somente uma avaliação, e uma avaliação deve ser somente de um serviço.
     </td>
   </tr>
 </table>
@@ -301,7 +301,7 @@ Associação binária de composição entre as classes Serviço (todo) e Avalia�
       Associações
     </th>
     <td>
-      Associação binária de composição entre as classes Serviço (todo) e Avaliação (parte); isto significa que um serviço possui somente uma avaliação, e uma avaliação deve ser somente de um serviço.
+      Associação binária de composição entre as classes Servico (todo) e Avaliacao (parte); isto significa que um serviço possui somente uma avaliação, e uma avaliação deve ser somente de um serviço.
     </td>
   </tr>
 </table>
