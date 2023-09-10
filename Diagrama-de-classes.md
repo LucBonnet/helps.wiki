@@ -32,9 +32,9 @@
     </th>
     <td>
       Seus atributos são:<br/>
-      - <b>nome<b/> (nome do usuário) do tipo String.<br/>
-      - <b>senha<b/> (senha do usuário) do tipo String.<br/>
-      - <b>email<b/> (e-mail do usuário) do tipo String.<br/>
+      - <b>nome</b> (nome do usuário) do tipo String.<br/>
+      - <b>senha</b> (senha do usuário) do tipo String.<br/>
+      - <b>email</b> (e-mail do usuário) do tipo String.<br/>
     </td>
   </tr>
   <tr>
@@ -42,8 +42,8 @@
       Métodos
     </th>
     <td>
-       - <b>Registrar()<b/>: responsável por instanciar um novo usuário.<br/> 
-       - <b>Consultar()<b/>: consulta todas as informações de um usuário.<br/>
+       - <b>Registrar()</b>: responsável por instanciar um novo usuário.<br/> 
+       - <b>Consultar()</b>: consulta todas as informações de um usuário.<br/>
     </td>
   </tr>
   <tr>
@@ -83,7 +83,7 @@
     </th>
     <td>
       Seus atributos são: <br/>
-      - <b>endereco<b/> (endereço do cliente) do tipo String.
+      - <b>endereco</b> (endereço do cliente) do tipo String.
     </td>
   </tr>
   <tr>
@@ -130,7 +130,7 @@
     </th>
     <td>
       Seus atributos são: <br/>
-      - <b>areasAtuacao<b/> (áreas de atuação do prestador) do tipo String[], é uma lista de string que armazena as áreas em que um prestador atua.
+      - <b>areasAtuacao</b> (áreas de atuação do prestador) do tipo String[], é uma lista de string que armazena as áreas em que um prestador atua.
     </td>
   </tr>
   <tr>
@@ -177,9 +177,9 @@
     </th>
     <td>
       Seus atributos são: <br/>
-      - <b>areaAtuacaoProposta<b/> (área de atuação do serviço proposto) do tipo String.<br/>
-      - <b>valor<b/> (valor do serviço à ser feito) do tipo decimal.<br/>
-      - <b>descricao<b/> (breve descrição com no máximo 200 caracteres do serviço proposto) do tipo String.<br/>
+      - <b>areaAtuacaoProposta</b> (área de atuação do serviço proposto) do tipo String.<br/>
+      - <b>valor</b> (valor do serviço à ser feito) do tipo decimal.<br/>
+      - <b>descricao</b> (breve descrição com no máximo 200 caracteres do serviço proposto) do tipo String.<br/>
     </td>
   </tr>
   <tr>
@@ -187,10 +187,10 @@
       Métodos
     </th>
     <td>
-     - <b>RegistrarProposta()<b/>: responsável por instanciar uma nova proposta.<br/>
-     - <b>AceitarPrestador()<b/>: responsável pela aceitação do prestador por parte do cliente, gerando um serviço.<br/>
-     - <b>AceitarProposta()<b/>: responsável pela aceitação da proposta por parte do prestador.<br/>
-     - <b>RegistrarValor()<b/>: responsável por registrar o valor da proposta, definido pelo prestador.<br/>
+     - <b>RegistrarProposta()</b>: responsável por instanciar uma nova proposta.<br/>
+     - <b>AceitarPrestador()</b>: responsável pela aceitação do prestador por parte do cliente, gerando um serviço.<br/>
+     - <b>AceitarProposta()</b>: responsável pela aceitação da proposta por parte do prestador.<br/>
+     - <b>RegistrarValor()</b>: responsável por registrar o valor da proposta, definido pelo prestador.<br/>
     </td>
   </tr>
   <tr>
@@ -231,9 +231,9 @@ Associação binária entre as classes Proposta e Prestador; isto significa que 
     </th>
     <td>
       Seus atributos são: <br/>
-      - <b>codigoServico<b/> (número de identificação do serviço) do tipo String.<br/>
-      - <b>detalhes<b/> (descrição detalhada do serviço à ser feito) do tipo String.<br/>
-      - <b>estado<b/> (estado atual do serviço) do tipo Boolean, que define se um serviço está em andamento (verdadeiro) ou já foi finalizado (falso).<br/>
+      - <b>codigoServico</b> (número de identificação do serviço) do tipo String.<br/>
+      - <b>detalhes</b> (descrição detalhada do serviço à ser feito) do tipo String.<br/>
+      - <b>estado</b> (estado atual do serviço) do tipo Boolean, que define se um serviço está em andamento (verdadeiro) ou já foi finalizado (falso).<br/>
     </td>
   </tr>
   <tr>
@@ -241,9 +241,9 @@ Associação binária entre as classes Proposta e Prestador; isto significa que 
       Métodos
     </th>
     <td>
-     - <b>RegistrarServiço()<b/>: responsável por instanciar um novo serviço.<br/>
-     - <b>DetalharServico()<b/>: responsável por registrar os detalhes do serviço, por parte do cliente.<br/>
-     - <b>RealizarPagamento()<b/>: responsável pelo pagamento do serviço por parte do cliente.<br/>
+     - <b>RegistrarServiço()</b>: responsável por instanciar um novo serviço.<br/>
+     - <b>DetalharServico()</b>: responsável por registrar os detalhes do serviço, por parte do cliente.<br/>
+     - <b>RealizarPagamento()</b>: responsável pelo pagamento do serviço por parte do cliente.<br/>
     </td>
   </tr>
   <tr>
@@ -284,8 +284,8 @@ Associação binária de composição entre as classes Serviço (todo) e Avalia�
     </th>
     <td>
       Seus atributos são: <br/>
-      - <b>nota<b/> (nota do serviço) do tipo decimal.<br/>
-      - <b>comentario<b/> (comentário sobre a execução do serviço) do tipo String.<br/>
+      - <b>nota</b> (nota do serviço) do tipo decimal.<br/>
+      - <b>comentario</b> (comentário sobre a execução do serviço) do tipo String.<br/>
     </td>
   </tr>
   <tr>
@@ -293,7 +293,7 @@ Associação binária de composição entre as classes Serviço (todo) e Avalia�
       Métodos
     </th>
     <td>
-     - <b>RegistrarAvaliação()<b/>: responsável por instanciar uma nova avaliação de um serviço.<br/>
+     - <b>RegistrarAvaliação()</b>: responsável por instanciar uma nova avaliação de um serviço.<br/>
     </td>
   </tr>
   <tr>
@@ -331,9 +331,9 @@ Associação binária de composição entre as classes Serviço (todo) e Avalia�
     </th>
     <td>
       Seus atributos são: <br/>
-      - <b>data<b/> (data do serviço) do tipo Date.<br/>
-      - <b>horario<b/> (horário em que o serviço será realizado) do tipo Time.<br/>
-      - <b>confirmacao<b/> (confirmação da data proposta pelo prestador, por parte do cliente) do tipo String.<br/>
+      - <b>data</b> (data do serviço) do tipo Date.<br/>
+      - <b>horario</b> (horário em que o serviço será realizado) do tipo Time.<br/>
+      - <b>confirmacao</b> (confirmação da data proposta pelo prestador, por parte do cliente) do tipo String.<br/>
     </td>
   </tr>
   <tr>
@@ -341,7 +341,7 @@ Associação binária de composição entre as classes Serviço (todo) e Avalia�
       Métodos
     </th>
     <td>
-     - <b>MarcarVisita()<b/>: responsável por instanciar um novo agendamento de um serviço.<br/>
+     - <b>MarcarVisita()</b>: responsável por instanciar um novo agendamento de um serviço.<br/>
     </td>
   </tr>
   <tr>
