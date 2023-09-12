@@ -136,13 +136,12 @@
   <tr>
     <th align="left">Fluxo Alternativo: <br/>O cliente e o prestador não utilizam o chat</th>
     <td>
-      1. O sistema deve disponibilizar o chat para a conversa entre os atores, Prestador e Cliente.<br/>
-      2. O sistema deve disponibilizar uma opção para o Prestador escolher uma data.<br/>
-      3. O Prestador deve informar a data definida.<br/>
-      4. O sistema deve confirmar a data definida pelo Prestador.<br/>
-      5. O sistema deve confirmar a data definida com o Cliente.<br/>
-      6. O Cliente confirma a data.<br/>
-      7. O sistema deve salvar a data marcada para este serviço.<br/>
+      1. O sistema deve disponibilizar uma opção para o Prestador escolher uma data.<br/>
+      2. O Prestador deve informar a data definida.<br/>
+      3. O sistema deve confirmar a data definida pelo Prestador.<br/>
+      4. O sistema deve confirmar a data definida com o Cliente.<br/>
+      5. O Cliente confirma a data.<br/>
+      6. O sistema deve salvar a data marcada para este serviço.<br/>
     </td>
   </tr>
 </table>
