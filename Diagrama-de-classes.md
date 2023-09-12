@@ -1,6 +1,6 @@
 # Diagrama
 
-![image](https://github.com/LucBonnet/helps/assets/36719698/c39566f6-4dc2-4ecc-a148-dd7541db83eb)
+![Diagrama de Classes](https://github.com/LucBonnet/helps/assets/36719698/3a8a810f-7abb-45de-9d3c-e0cd745475ab)
 
 <br/>
 
@@ -200,6 +200,8 @@
     <td>
       Associação binária entre as classes Proposta e Cliente; isto significa que uma proposta deve ser solicitada somente por um cliente, e um cliente pode solicitar no mínimo nenhuma e no máximo muitas propostas.<br/><br/>
 Associação binária entre as classes Proposta e Prestador; isto significa que uma proposta deve ser recebida somente por um prestador, e um prestador pode receber no mínimo nenhuma e no máximo muitas propostas.
+<br/><br/>
+Associação binária de composição entre as classes Proposta (todo) e Servico (parte); isto significa que uma proposta se torna no mínimo nenhum e no máximo um serviço, e um serviço é o resultado de somente uma proposta.
     </td>
   </tr>
 </table>
@@ -241,8 +243,61 @@ Associação binária entre as classes Proposta e Prestador; isto significa que 
       Métodos
     </th>
     <td>
-     - <b>RegistrarServiço()</b>: responsável por instanciar um novo serviço.<br/>
+     - <b>RegistrarServico()</b>: responsável por instanciar um novo serviço.<br/>
      - <b>DetalharServico()</b>: responsável por registrar os detalhes do serviço, por parte do cliente.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">
+      Associações
+    </th>
+    <td>
+      Associação binária de composição entre as classes Servico (todo) e Agendamento (parte); isto significa que um serviço deve marcar somente um agendamento, e um agendamento deve ser marcado por somente um serviço.
+<br/><br/>
+Associação binária de composição entre as classes Servico (todo) e Avaliacao (parte); isto significa que um serviço possui somente uma avaliação, e uma avaliação deve ser somente de um serviço.
+<br/><br/>
+Associação binária de composição entre as classes Servico (parte) e Proposta (todo); isto significa que um serviço é o resultado de somente uma proposta, e uma proposta se torna no mínimo nenhum e no máximo um serviço.
+<br/><br/>
+Associação binária de composição entre as classes Servico (todo) e Pagamento (parte); isto significa que um serviço possui somente um pagamento, e um pagamento deve ser somente de um serviço.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## Pagamento
+
+<table>
+  <tr>
+    <th align="left">
+      Nome da Classe
+    </th>
+    <td>
+      Pagamento
+    </td>
+  </tr>
+  <tr>
+    <th align="left">
+      Descrição
+    </th>
+    <td>
+      Esta classe define informações referentes ao pagamento do serviço.
+    </td>
+  </tr>
+  <tr>
+    <th align="left">
+      Atributos
+    </th>
+    <td>
+      Seus atributos são: <br/>
+      - <b>tipoPagamento </b> (tipo do pagamento) do tipo String.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">
+      Métodos
+    </th>
+    <td>
      - <b>RealizarPagamento()</b>: responsável pelo pagamento do serviço por parte do cliente.<br/>
     </td>
   </tr>
@@ -251,8 +306,7 @@ Associação binária entre as classes Proposta e Prestador; isto significa que 
       Associações
     </th>
     <td>
-      Associação binária de composição entre as classes Servico (todo) e Agendamento (parte); isto significa que um serviço deve marcar somente um agendamento, e um agendamento deve ser marcado por somente um serviço.<br/><br/>
-Associação binária de composição entre as classes Servico (todo) e Avaliacao (parte); isto significa que um serviço possui somente uma avaliação, e uma avaliação deve ser somente de um serviço.
+      Associação binária de composição entre as classes Servico (todo) e Pagamento (parte); isto significa que um serviço possui somente um pagamento, e um pagamento deve ser somente de um serviço.
     </td>
   </tr>
 </table>
@@ -293,7 +347,7 @@ Associação binária de composição entre as classes Servico (todo) e Avaliaca
       Métodos
     </th>
     <td>
-     - <b>RegistrarAvaliação()</b>: responsável por instanciar uma nova avaliação de um serviço.<br/>
+     - <b>RegistrarAvaliacao()</b>: responsável por instanciar uma nova avaliação de um serviço.<br/>
     </td>
   </tr>
   <tr>
@@ -305,6 +359,8 @@ Associação binária de composição entre as classes Servico (todo) e Avaliaca
     </td>
   </tr>
 </table>
+
+<br/>
 
 ## Agendamento
 
