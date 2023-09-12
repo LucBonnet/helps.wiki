@@ -190,10 +190,6 @@
     <td>
       A partir do passo 9: o sistema não valida as informações do pagamento.<br/>
       10. O sistema deve permitir o Cliente escolher novamente a opção de pagamento.<br/>
-      11. O Cliente deve escolher uma opção.<br/>
-      12. O sistema deve permitir o pagamento.<br/>
-      13. O Cliente deve pagar o serviço.<br/>
-      14. O sistema salva o serviço como pago e finalizado.<br/>
     </td>
   </tr>
 </table>
@@ -226,17 +222,18 @@
   <tr>
     <th align="left">Fluxo principal</th>
     <td>
-      1. O sistema deve mostrar os valores possíveis para a avaliação e disponibilizar um espaço para o comentário.<br/>
-      2. O Cliente deve escolher um valor de avaliação e escrever um comentário.<br/>
-      3. O sistema deve salvar a avaliação e o comentário relacionando com o Prestador do serviço.<br/>
+      1. O cliente deve selecionar a opção avaliar serviço.<br/>
+      2. O sistema deve mostrar os valores possíveis para a avaliação e disponibilizar um espaço para o comentário.<br/>
+      3. O Cliente deve escolher um valor de avaliação e escrever um comentário.<br/>
+      4. O sistema deve salvar a avaliação e o comentário relacionando com o Prestador do serviço.<br/>
     </td>
   </tr>
   <tr>
     <th align="left">Fluxo Alternativo: <br/>Sem comentário</th>
     <td>
-      1. O sistema deve mostrar os valores possíveis para a avaliação e disponibilizar um espaço para o comentário.<br/>
-      2. O Cliente deve escolher um valor de avaliação e não escrever nenhum comentário.<br/>
-      3. O sistema deve salvar apenas a avaliação relacionando com o Prestador do serviço.<br/>
+      A partir do passo 2: o cliente não escreve um comentário <br/>
+      3. O Cliente deve escolher um valor de avaliação e não escrever nenhum comentário.<br/>
+      4. O sistema deve salvar apenas a avaliação relacionando com o Prestador do serviço.<br/>
     </td>
   </tr>
 </table>
@@ -400,7 +397,7 @@
   </tr>
   <tr>
     <th align="left">Pós-condição</th>
-    <td>O prestador do serviço será atualizado.</td>
+    <td>A lista de serviços de um prestador será atualizada.</td>
   </tr>
   <tr>
     <th align="left">Fluxo principal</th>
