@@ -1,6 +1,6 @@
 # Diagrama
 
-![Diagrama de Classes](https://github.com/LucBonnet/helps/assets/36719698/3a8a810f-7abb-45de-9d3c-e0cd745475ab)
+![Diagrama de Classes](https://github.com/LucBonnet/helps/assets/36719698/cabe1cec-48e7-487f-b0f5-dbe97e1c94d4)
 
 <br/>
 
@@ -188,7 +188,7 @@
     </th>
     <td>
      - <b>RegistrarProposta()</b>: responsável por instanciar uma nova proposta.<br/>
-     - <b>AceitarPrestador()</b>: responsável pela aceitação do prestador por parte do cliente, gerando um serviço.<br/>
+     - <b>AceitarPrestador()</b>: responsável pela aceitação do prestador por parte do cliente, gerando um serviço. Retorna um valor booleano que representa a aceitação do prestador.<br/>
      - <b>AceitarProposta()</b>: responsável pela aceitação da proposta por parte do prestador.<br/>
      - <b>RegistrarValor()</b>: responsável por registrar o valor da proposta, definido pelo prestador.<br/>
     </td>
