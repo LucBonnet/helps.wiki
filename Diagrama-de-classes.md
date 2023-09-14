@@ -412,6 +412,6 @@ Associação binária de composição entre as classes Servico (todo) e Pagament
 
 <br/>
 
-## Diagrama de Objetos
+# Diagrama de Objetos
 
 ![image](https://github.com/LucBonnet/helps/assets/119543842/e3c691ea-9c44-4d3f-89ac-fcdece45dd8d)
