@@ -4,7 +4,11 @@
 
 ## Diagrama de sequência UC02 - Detalhar serviço
 
+![Diagram_de_Sequencia(UC02)](https://github.com/LucBonnet/helps/assets/36719698/7190bc1a-c94f-47a6-a45d-9a0cbe30a772)
+
 ## Diagrama de sequência UC03 - Marcar visita
+
+![Diagram_de_Sequencia(UC03)](https://github.com/LucBonnet/helps/assets/36719698/2ce8046a-4bba-44f8-840f-6224c063d71d)
 
 ## Diagrama de sequência UC04 - Efetuar pagamento
 
