@@ -2,6 +2,8 @@
 
 ## Diagrama de sequência UC01 - Solicitar serviço
 
+![image](https://github.com/LucBonnet/helps/assets/36719698/9b0424f0-f415-47a5-87b2-54c52b253e63)
+
 ## Diagrama de sequência UC02 - Detalhar serviço
 
 ![Diagram_de_Sequencia(UC02)](https://github.com/LucBonnet/helps/assets/36719698/7190bc1a-c94f-47a6-a45d-9a0cbe30a772)
@@ -15,6 +17,8 @@
 ![image](https://github.com/LucBonnet/helps/assets/36719698/96cf411f-d588-46c6-9162-2b864143b713)
 
 ## Diagrama de sequência UC05 - Avaliar serviço
+
+![image](https://github.com/LucBonnet/helps/assets/36719698/8f2a4783-dab4-4050-b73f-9270c2ed10e2)
 
 ## Diagrama de sequência UC06 - Gerenciar conta cliente
 
