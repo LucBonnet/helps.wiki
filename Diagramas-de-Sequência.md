@@ -22,11 +22,14 @@
 
 ## Diagrama de sequência UC06 - Gerenciar conta cliente
 
+![image](https://github.com/LucBonnet/helps/assets/36719698/59e93043-be12-428c-bf63-9f201c265512)
+
 ## Diagrama de sequência UC07 - Gerenciar conta prestador
 
 ![image](https://github.com/LucBonnet/helps/assets/36719698/6cd043b0-0855-42e7-93f4-a36d980eaf08)
 
 ## Diagrama de sequência UC08 - Aceitar prestador
 
+![image](https://github.com/LucBonnet/helps/assets/36719698/626351ab-a3c6-4ef1-b281-2d4d1c8b5a74)
 
 
