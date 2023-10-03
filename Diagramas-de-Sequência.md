@@ -1,5 +1,3 @@
-# Diagramas de Sequência
-
 ## Diagrama de sequência UC01 - Solicitar serviço
 
 ![image](https://github.com/LucBonnet/helps/assets/36719698/9b0424f0-f415-47a5-87b2-54c52b253e63)
