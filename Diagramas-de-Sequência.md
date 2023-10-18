@@ -1,6 +1,6 @@
 # Diagrama de sequência UC01 - Solicitar serviço
 
-![image](https://github.com/LucBonnet/helps/assets/36719698/9b0424f0-f415-47a5-87b2-54c52b253e63)
+![sequencia01certo](https://github.com/LucBonnet/helps/assets/119543842/bd895fd2-90a1-4389-82af-676a966f77c9)
 
 # Diagrama de sequência UC02 - Detalhar serviço
 
