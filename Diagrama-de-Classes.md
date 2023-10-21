@@ -1,6 +1,6 @@
 # Diagrama
 
-![Diagrama de Classes](https://github.com/LucBonnet/helps/assets/36719698/738d092e-41c0-4ad5-aeaa-3244e9789b74)
+![Diagrama de Classes](https://github.com/LucBonnet/helps/assets/36719698/e57c0689-af36-49d2-b9da-bda050e22f34)
 
 <br/>
 
