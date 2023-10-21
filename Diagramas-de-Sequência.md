@@ -12,7 +12,7 @@
 
 # Diagrama de sequência UC04 - Efetuar pagamento
 
-![image](https://github.com/LucBonnet/helps/assets/36719698/96cf411f-d588-46c6-9162-2b864143b713)
+![image](https://github.com/LucBonnet/helps/assets/36719698/597bfe7a-4b34-47f7-8097-3449d5c1ae52)
 
 # Diagrama de sequência UC05 - Avaliar serviço
 
